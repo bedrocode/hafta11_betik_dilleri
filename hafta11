@@ -1,0 +1,33 @@
+  GNU nano 7.2                              logical.sh *                                      
+echo "A sayısını giriniz: "
+read A 
+echo "B sayısını giriniz: "
+read B 
+echo "hangisinde islem yapmak istiyorsun"
+echo "1- VE && "  
+echo "2- ya da || "
+echo "3- değil !"
+read secenek 
+if ["$secenek" -eq 1]; then
+        echo $((a&&b))
+elif ["$secenek" -eq 2]; then
+        echo $((a||b))
+elif ["$secenek" -eq 3]; then
+        echo "hangisinin değili kardeş?"
+        echo "1-A'nın değili "
+        echo "2-B'nin değili"
+        echo "3-VE nin değili"
+        echo "4-ya da'nın değili"
+read secenek2
+if["$secenek2" -eq 1]; then 
+        echo $((!a))
+elif["$secenek2" -eq 2]; then
+        echo $((!b))
+elif["$secenek2" -eq 3]; then
+        echo $((!(a || b)))
+else 
+        echo "geçersiz işlem"
+fi  
+else
+        echo"başka bir işlem seçiniz"
+fi
